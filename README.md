@@ -47,7 +47,7 @@ Backend-oriented developer and UFABC student with experience in software develop
 
 ## Contact
 
-- Email: pedromasunaga@aluno.ufabc.edu.br
+- Email: pedro.masunaga@aluno.ufabc.edu.br
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
 
 ---
@@ -74,7 +74,7 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 
 ## Experiência acadêmica e de pesquisa
 
-- Participante de um projeto da UFABC publicado na *PesquisaBC* sobre melhoria da acessibilidade de EPIs por meio de uma capuz protetor inteligente para proteção biológica.
+- Participante de um projeto da UFABC publicado na *PesquisaBC* sobre melhoria da acessibilidade de EPIs por meio de um capuz protetor inteligente para proteção biológica.
 - Contribuição em um trabalho com monitoramento via smartphone e soluções de proteção de baixo custo com foco em acessibilidade.
 - Participação em um projeto apoiado pela FAPESP relacionado à COVID-19.
 
@@ -101,5 +101,5 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 
 ## Contato
 
-- Email: pedromasunaga@aluno.ufabc.edu.br
+- Email: pedro.masunaga@aluno.ufabc.edu.br
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
