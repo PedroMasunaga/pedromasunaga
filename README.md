@@ -1,6 +1,5 @@
-# Pedro Masunaga / Pedro Masunaga
+# Pedro Masunaga
 
-[![License](https://img.shields.io/github/license/PedroMasunaga/pedromasunaga)](https://github.com/PedroMasunaga/pedromasunaga)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-masunaga)
 [![GitHub stars](https://img.shields.io/github/stars/PedroMasunaga/pedromasunaga?style=social)](https://github.com/PedroMasunaga/pedromasunaga/stargazers)
 
@@ -20,8 +19,6 @@ Table of Contents / Índice
 - Experience / Experiência
 - Contact / Contato
 - How to collaborate / Como colaborar
-- License / Licença
-- Notes / Observações
 
 ---
 
@@ -47,18 +44,13 @@ Tools & Concepts / Ferramentas e conceitos:
 
 ## Projects / Projetos
 - Smart protective hood (COVID-era research) — low-cost PPE with smartphone connectivity and accessibility-focused design.  
-  Touca protetora inteligente (pesquisa durante a pandemia de COVID) — EPI de baixo custo com conectividade via smartphone e foco em acessibilidade.  
-  [adicionar link para repositório / demo]
+  Touca protetora inteligente (pesquisa durante a pandemia de COVID) — EPI de baixo custo com conectividade via smartphone e foco em acessibilidade.
 
 - Android apps — hobby and side projects aimed at Google Play publication (in development).  
   Aplicativos Android — projetos pessoais com objetivo de publicação no Google Play (em desenvolvimento).  
-  [adicionar links dos apps]
 
 - Embedded demos — ESP32 / Arduino sensor and connectivity examples.  
-  Demos embarcados — exemplos com ESP32/Arduino envolvendo sensores e conectividade.  
-  [adicionar links dos repositórios]
-
-(Substitua os links entre colchetes pelos URLs corretos de cada projeto.)
+  Demos embarcados — exemplos com ESP32/Arduino envolvendo sensores e conectividade.
 
 ---
 
@@ -87,7 +79,7 @@ Goals / Objetivos:
 ---
 
 ## Experience / Experiência
-- Computer Science student at UFABC since 2019 / Estudante de Ciência da Computação na UFABC desde 2019  
+- Computer Science student at UFABC / Estudante de Ciência da Computação na UFABC
 - Currently freelancing — building apps aimed at publication on Google Play / Atualmente trabalho como freelancer — desenvolvendo aplicativos com objetivo de publicação no Google Play
 
 ---
@@ -95,28 +87,3 @@ Goals / Objetivos:
 ## Contact / Contato
 - Email / E-mail: pedro.masunaga@aluno.ufabc.edu.br  
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
-
-Prefer Portuguese or English — both are welcome.  
-Prefiro português ou inglês — ambos são bem-vindos.
-
----
-
-## How to collaborate / Como colaborar
-If you want to discuss a project, contribute, or try an idea together, email me or message on LinkedIn. I’m open to collaboration, freelance work, and research partnerships.  
-Se quiser discutir um projeto, contribuir ou desenvolver uma ideia em conjunto, envie um e‑mail ou uma mensagem no LinkedIn. Estou aberto a colaborações, trabalhos como freelancer e parcerias de pesquisa.
-
----
-
-## License / Licença
-This repository is licensed under the terms shown in the LICENSE file (if present).  
-Este repositório está licenciado conforme indicado no arquivo LICENSE (se presente).
-
----
-
-## Notes / Observações
-- Add links and screenshots for your top 1–2 projects to increase engagement.  
-  Adicione links e capturas de tela dos seus 1–2 principais projetos para aumentar o engajamento.
-- Consider adding GitHub README widgets (activity, languages, or readme-stats) if you want dynamic metrics.  
-  Considere adicionar widgets no README (atividade, linguagens ou readme-stats) para métricas dinâmicas.
-- Keep the top section short: the first 2–3 lines are what most visitors read.  
-  Mantenha a parte superior enxuta: as primeiras 2–3 linhas são o que a maioria dos visitantes lê.
