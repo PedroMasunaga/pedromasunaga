@@ -87,9 +87,3 @@ Sou desenvolvedor com foco em backend e estudante de Ciência da Computação na
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
 
 Prefer Portuguese or English — both are welcome.
-
----
-
-## License / Licença
-
-This repository's content is available under [choose your license]. Add a LICENSE file if you want a specific license. / O conteúdo deste repositório está disponível sob [escolha sua licença]. Adicione um arquivo LICENSE se quiser especificar uma licença.
