@@ -2,7 +2,7 @@
 
 Backend developer | UFABC student | Embedded systems and software enthusiast
 
-[GitHub](https://github.com/PedroMasunaga) • [LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
+[LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
 
 ## About me
 
@@ -47,9 +47,8 @@ Backend-oriented developer and UFABC student with experience in software develop
 
 ## Contact
 
-- GitHub: https://github.com/PedroMasunaga
+- Email: pedromasunaga@aluno.ufabc.edu.br
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
-- Email: your-email@example.com
 
 ---
 
@@ -57,7 +56,7 @@ Backend-oriented developer and UFABC student with experience in software develop
 
 Desenvolvedor backend | Estudante da UFABC | Entusiasta de sistemas embarcados e software
 
-[GitHub](https://github.com/PedroMasunaga) • [LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
+[LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
 
 ## Sobre mim
 
@@ -102,6 +101,5 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 
 ## Contato
 
-- GitHub: https://github.com/PedroMasunaga
+- Email: pedromasunaga@aluno.ufabc.edu.br
 - LinkedIn: https://www.linkedin.com/in/pedro-masunaga
-- Email: your-email@example.com
