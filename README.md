@@ -53,13 +53,13 @@ Backend-oriented developer and UFABC student with experience in software develop
 
 # Pedro Masunaga
 
-Desenvolvedor backend | Estudante da UFABC | Entusiasta de sistemas embarcados e software
+Desenvolvedor backend | Estudante de Ciência da Computação na UFABC | Entusiasta de sistemas embarcados e software
 
 [LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
 
 ## Sobre mim
 
-Desenvolvedor com foco em backend e estudante de Ciência da Comlutação na UFABC, com experiência em desenvolvimento de software, sistemas embarcados e programação em múltiplas linguagens. Gosto de construir soluções práticas em backend, mobile e hardware.
+Desenvolvedor com foco em backend e estudante na UFABC, com experiência em desenvolvimento de software, sistemas embarcados e programação em múltiplas linguagens. Gosto de construir soluções práticas em backend, mobile e hardware.
 
 ## Tecnologias com as quais trabalho
 
