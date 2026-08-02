@@ -1,6 +1,6 @@
 # Pedro Masunaga
 
-Backend developer | UFABC student | Embedded systems and software enthusiast
+Backend developer | Computer Science student at UFABC | Embedded systems and software enthusiast
 
 [LinkedIn](https://www.linkedin.com/in/pedro-masunaga)
 
@@ -20,9 +20,8 @@ Backend-oriented developer and UFABC student with experience in software develop
 
 ## Research and academic involvement
 
-- Participant in a UFABC research project featured in *PesquisaBC* about improving accessibility of PPE through a smart protective hood for biological protection.
+- Participant during Covid-19 pandemic in a FAPESP-supported research project at UFABC featured in *PesquisABC* about improving accessibility of PPE through a smart protective hood for biological protection. 
 - Contributed to work involving low-cost, smartphone-connected monitoring and accessibility-focused protection solutions.
-- Participated in a FAPESP-supported project related to COVID-19.
 
 ## Interests
 
@@ -60,7 +59,7 @@ Desenvolvedor backend | Estudante da UFABC | Entusiasta de sistemas embarcados e
 
 ## Sobre mim
 
-Desenvolvedor com foco em backend e estudante da UFABC, com experiência em desenvolvimento de software, sistemas embarcados e programação em múltiplas linguagens. Gosto de construir soluções práticas em backend, mobile e hardware.
+Desenvolvedor com foco em backend e estudante de Ciência da Comlutação na UFABC, com experiência em desenvolvimento de software, sistemas embarcados e programação em múltiplas linguagens. Gosto de construir soluções práticas em backend, mobile e hardware.
 
 ## Tecnologias com as quais trabalho
 
@@ -74,9 +73,8 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 
 ## Experiência acadêmica e de pesquisa
 
-- Participante de um projeto da UFABC publicado na *PesquisaBC* sobre melhoria da acessibilidade de EPIs por meio de um capuz protetor inteligente para proteção biológica.
+- Participante durante a pandemia da Covid-19 de um projeto apoiado pela FAPESP na UFABC publicado na *PesquisaBC* sobre melhoria da acessibilidade de EPIs por meio de um capuz protetor inteligente para proteção biológica.
 - Contribuição em um trabalho com monitoramento via smartphone e soluções de proteção de baixo custo com foco em acessibilidade.
-- Participação em um projeto apoiado pela FAPESP relacionado à COVID-19.
 
 ## Interesses
 
