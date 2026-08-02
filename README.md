@@ -18,6 +18,12 @@ Backend-oriented developer and UFABC student with experience in software develop
 - ESP32
 - Android
 
+## Research and academic involvement
+
+- Participant in a UFABC research project featured in *PesquisaBC* about improving accessibility of PPE through a smart protective hood for biological protection.
+- Contributed to work involving low-cost, smartphone-connected monitoring and accessibility-focused protection solutions.
+- Participated in a FAPESP-supported project related to COVID-19.
+
 ## Interests
 
 - Backend engineering
@@ -36,7 +42,6 @@ Backend-oriented developer and UFABC student with experience in software develop
 ## Experience
 
 - UFABC student since 2019
-- Participated in a FAPESP-supported project related to COVID-19
 - Currently working as a freelancer
 - Building apps with the goal of publishing on Google Play
 
@@ -68,6 +73,12 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 - ESP32
 - Android
 
+## Experiência acadêmica e de pesquisa
+
+- Participante de um projeto da UFABC publicado na *PesquisaBC* sobre melhoria da acessibilidade de EPIs por meio de uma capuz protetor inteligente para proteção biológica.
+- Contribuição em um trabalho com monitoramento via smartphone e soluções de proteção de baixo custo com foco em acessibilidade.
+- Participação em um projeto apoiado pela FAPESP relacionado à COVID-19.
+
 ## Interesses
 
 - Engenharia backend
@@ -86,7 +97,6 @@ Desenvolvedor com foco em backend e estudante da UFABC, com experiência em dese
 ## Experiência
 
 - Estudante da UFABC desde 2019
-- Participação em projeto apoiado pela FAPESP relacionado à COVID-19
 - Atualmente atuando como freelancer
 - Desenvolvendo aplicativos com objetivo de publicação na Google Play
 
